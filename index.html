@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en-NZ" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fourie Building Group Tauranga | Construction, Project Management &amp; School Projects</title>
+  <meta
+    name="description"
+    content="Fourie Building Group Ltd delivers quality construction, renovations & additions, project management, consultancy, and Ministry of Education school projects across Tauranga, Papamoa, Mount Maunganui, and the Bay of Plenty."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Fourie Building Group — Construction, Project Management &amp; Consultancy" />
+  <meta
+    property="og:description"
+    content="Building with precision in Tauranga & the Bay of Plenty. Residential renovations, project management, consultancy, and preferred supplier for New Zealand school projects."
+  />
+  <meta property="og:image" content="assets/images/hero-main.jpg" />
+  <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg" />
+
+  <!-- Pre-paint theme loader: defaults to crisp Light (white) mode and honors saved toggle -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("fbg-theme");
+        if (saved === "dark" || saved === "light") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Crisp geometric grotesque typography (Inter with Apple SF Pro fallback) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/gallery.css" />
+
+  <!-- Local Business Structured Data (SEO) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "GeneralContractor",
+      "name": "Fourie Building Group Ltd",
+      "url": "https://www.fouriebg.co.nz/",
+      "email": "office@fouriebg.co.nz",
+      "telephone": "+64212726724",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "22 Rainey Crescent, Papamoa Beach",
+        "addressLocality": "Tauranga",
+        "postalCode": "3118",
+        "addressCountry": "NZ"
+      },
+      "areaServed": ["Tauranga", "Papamoa", "Mount Maunganui", "Bay of Plenty", "East Coast"]
+    }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ======================================================================
+       STICKY FROSTED NAVIGATION
+       ====================================================================== -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-link" aria-label="Fourie Building Group — Home">
+        <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true">
+          <polygon points="15,17 62,9.5 62,31 15,38" fill="#0EA0AF" />
+          <polygon points="62,9.5 85,20 85,41 62,31" fill="#008D94" />
+          <polygon points="15,38 62,31 62,51.5 15,58.5" fill="#4C8491" />
+          <polygon points="62,31 85,41 85,62 62,51.5" fill="#A9B2B9" />
+          <polygon points="15,58.5 38.5,55 38.5,92 15,81" fill="#35464D" />
+          <polygon points="38.5,55 62,51.5 62,73 38.5,77" fill="#A9B2B9" />
+          <polygon points="62,51.5 85,62 85,84.5 38.5,92 38.5,77 62,73" fill="#D1D2D4" />
+        </svg>
+        <span class="brand-wordmark">
+          <span class="brand-name">FOURIE</span>
+          <span class="brand-sub">BUILDING GROUP</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#schools">Schools</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle-btn"
+          aria-pressed="false"
+          aria-label="Switch to dark mode"
+        >
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z" />
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <span class="theme-toggle-label" id="theme-toggle-label">Dark</span>
+        </button>
+
+        <a href="#contact" class="btn btn--primary btn--sm nav-cta-desktop">Start a Project</a>
+
+        <button
+          type="button"
+          class="nav-menu-btn"
+          id="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Toggle navigation menu"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Frosted Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <ul class="mobile-nav-list">
+      <li><a href="#services">Services <span>&rsaquo;</span></a></li>
+      <li><a href="#schools">School Projects <span>&rsaquo;</span></a></li>
+      <li><a href="#projects">Project Gallery <span>&rsaquo;</span></a></li>
+      <li><a href="#about">About &amp; Community <span>&rsaquo;</span></a></li>
+      <li><a href="#contact">Contact <span>&rsaquo;</span></a></li>
+    </ul>
+    <div class="mobile-drawer-footer">
+      <a href="#contact" class="btn btn--primary">Start a Project</a>
+      <div class="mobile-drawer-phones">
+        Call <a href="tel:+64212726724">021 272 6724</a> or <a href="tel:+64272128011">027 212 8011</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- ====================================================================
+         HERO SECTION
+         ==================================================================== -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <span class="eyebrow">Tauranga · Papamoa · Mount Maunganui</span>
+          <h1 class="hero-title">
+            Building with precision.
+            <span class="hero-title-accent">Crafted to last.</span>
+          </h1>
+          <p class="hero-subtitle">
+            Fourie Building Group is a dedicated, trustworthy preferred supplier and contractor specialising in construction, project management, and cost-effective consultancy across residential renovations and New Zealand schools.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn--primary">Discuss Your Project</a>
+            <a href="#projects" class="text-link">Explore our work &rsaquo;</a>
+          </div>
+        </div>
+
+        <div class="hero-media-frame reveal">
+          <img
+            src="assets/images/hero-main.jpg"
+            alt="Sunlit modern Tauranga coastal timber home renovation crafted by Fourie Building Group"
+            width="1344"
+            height="756"
+            fetchpriority="high"
+          />
+          <div class="hero-meta-strip">
+            <div class="hero-meta-item">
+              <span class="hero-meta-label">Construction</span>
+              <span class="hero-meta-value">Renovations, Additions &amp; School Builds</span>
+            </div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-label">Project Management</span>
+              <span class="hero-meta-value">Budget, Timelines &amp; Site Safety</span>
+            </div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-label">Direct Contact</span>
+              <span class="hero-meta-value">
+                <a href="tel:+64212726724">021 272 6724</a> or <a href="tel:+64272128011">027 212 8011</a>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         APPLE BENTO GRID — SERVICES & CAPABILITIES
+         ==================================================================== -->
+    <section class="section section--subtle" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">What We Do</span>
+          <h2 class="section-title">
+            Built for Tauranga. <span class="muted">Designed around you.</span>
+          </h2>
+          <p class="section-subtitle">
+            From thoughtful residential extensions to Ministry of Education classroom builds, we take the time to consult closely so every project achieves the best outcome at the best cost.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Tall Left Card: Renovations & Additions -->
+          <article class="bento-card bento-card--photo reveal">
+            <img
+              src="assets/images/project-reno-extension.jpg"
+              alt="Modern Papamoa residential extension opening onto a hardwood timber deck and cedar pergola"
+              loading="lazy"
+            />
+            <div class="bento-photo-body">
+              <span class="bento-tag">Renovations &amp; Additions</span>
+              <h3>Transforming spaces with craftsmanship.</h3>
+              <p>
+                Talk to us about renovations, extensions, or add-on projects. Backed by strong relationships with qualified local subcontractors, we manage every detail cleanly and cost-effectively.
+              </p>
+              <a
+                href="#contact"
+                class="btn btn--ghost-light btn--sm"
+                data-prefill-service="Renovations & Additions"
+              >
+                Plan a renovation
+              </a>
+            </div>
+          </article>
+
+          <!-- Right Column Stack -->
+          <div class="bento-right-stack">
+            <!-- Top-Right Wide Card: School Projects Overview -->
+            <article class="bento-card bento-card--split reveal">
+              <div class="bento-split-text">
+                <span class="bento-tag">Preferred School Supplier</span>
+                <h3>Modern learning spaces for schools &amp; kura.</h3>
+                <p>
+                  Dedicated school and kura building works delivered safely around term schedules—from rural technology classrooms to campus upgrades.
+                </p>
+                <a href="#schools" class="text-link">View featured schools &rsaquo;</a>
+              </div>
+              <div class="bento-split-media">
+                <img
+                  src="assets/images/schools/kura-interior.jpg"
+                  alt="Modern sunlit New Zealand school technology classroom interior"
+                  loading="lazy"
+                />
+              </div>
+            </article>
+
+            <!-- Bottom-Right Split Pair -->
+            <div class="bento-bottom-row">
+              <!-- Community Tile -->
+              <article class="bento-card bento-card--brand reveal">
+                <div>
+                  <span class="bento-tag">Community</span>
+                  <h3>Building Dreams. Upskilling Local Tamariki.</h3>
+                </div>
+                <p>
+                  Every project invests back into our community—mentoring and upskilling young, driven tamariki on real builds.
+                </p>
+              </article>
+
+              <!-- Planning & Consultancy Tile -->
+              <article class="bento-card bento-card--slate reveal">
+                <div>
+                  <span class="bento-tag">Planning &amp; Consultancy</span>
+                  <h3>Collaborative from day one.</h3>
+                  <ul class="check-list">
+                    <li>
+                      <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10.5L8.2 14.2L15.8 6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                      <span>Budget management</span>
+                    </li>
+                    <li>
+                      <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10.5L8.2 14.2L15.8 6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                      <span>Construction programme timelines</span>
+                    </li>
+                    <li>
+                      <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10.5L8.2 14.2L15.8 6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                      <span>Health &amp; safety excellence</span>
+                    </li>
+                  </ul>
+                </div>
+                <a
+                  href="#contact"
+                  class="text-link"
+                  style="color:#5CD5E0;font-size:0.875rem;"
+                  data-prefill-service="Planning & Project Management"
+                >
+                  Book a consultation &rsaquo;
+                </a>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         STANDOUT DEDICATED SCHOOL PROJECTS SHOWCASE (#schools)
+         Data-driven via js/schools-data.js so each school has its own clear
+         visual section, images, and project details (easy to add more later!)
+         ==================================================================== -->
+    <section class="section" id="schools">
+      <div class="container">
+        <div class="schools-intro-bar reveal">
+          <div class="section-header">
+            <span class="eyebrow">Education &amp; School Projects</span>
+            <h2 class="section-title">
+              Transforming classrooms. <span class="muted">Built for tamariki.</span>
+            </h2>
+            <p class="section-subtitle">
+              We are proud to be a preferred supplier for school projects across the Bay of Plenty and East Coast. Explore each featured school build below.
+            </p>
+          </div>
+          <div class="moe-badge">
+            <span class="moe-badge-dot" aria-hidden="true"></span>
+            <span>Preferred School &amp; Kura Building Supplier</span>
+          </div>
+        </div>
+
+        <!-- Dedicated school showcase cards rendered cleanly by js/gallery.js -->
+        <div class="schools-list" id="schools-list"></div>
+
+        <div class="schools-cta-banner reveal">
+          <div>
+            <h3>Planning a school classroom build, deck, or campus upgrade?</h3>
+            <p>
+              We work closely with principals, boards of trustees, and Ministry of Education project managers to deliver safe, cost-effective school works.
+            </p>
+          </div>
+          <a
+            href="#contact"
+            class="btn btn--primary"
+            data-prefill-service="School Projects"
+          >
+            Discuss a School Project
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         INTERACTIVE PROJECT GALLERY (#projects)
+         ==================================================================== -->
+    <section class="section section--subtle" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Project Gallery</span>
+          <h2 class="section-title">
+            Selected work. <span class="muted">Inspect the detail.</span>
+          </h2>
+          <p class="section-subtitle">
+            Filter by project type and select any build to open the full-screen project viewer.
+          </p>
+        </div>
+
+        <div class="gallery-toolbar reveal">
+          <div class="gallery-filters" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">
+              All Projects
+            </button>
+            <button type="button" class="filter-btn" data-filter="renovations" aria-pressed="false">
+              Renovations &amp; Additions
+            </button>
+            <button type="button" class="filter-btn" data-filter="schools" aria-pressed="false">
+              School &amp; Kura Builds
+            </button>
+            <button type="button" class="filter-btn" data-filter="planning" aria-pressed="false">
+              Planning &amp; Management
+            </button>
+          </div>
+          <span class="gallery-count" id="gallery-count" aria-live="polite">6 featured projects</span>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         ABOUT — THE FOURIE DIFFERENCE & COMMUNITY CRAFT (#about)
+         ==================================================================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Why Choose Us</span>
+          <h2 class="section-title">
+            The Fourie Building Group difference.
+          </h2>
+          <p class="section-subtitle">
+            Quality projects delivered on-time and cost-effectively through honest communication and genuine attention to detail.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card reveal">
+            <span class="pillar-num">01 · CONSULTATION</span>
+            <h3>Cost-effective from concept to handover.</h3>
+            <p>
+              We take the time to consult closely with every client up front, sharing practical strategies so you understand exactly what is required for a strong, cost-effective build.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <span class="pillar-num">02 · DISCIPLINE</span>
+            <h3>Focus on budget, timelines &amp; safety.</h3>
+            <p>
+              From design review through final inspection, we go the extra mile on budget tracking, construction programme timelines, project planning, and site health &amp; safety.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <span class="pillar-num">03 · TRUST</span>
+            <h3>Commitment to strong relationships.</h3>
+            <p>
+              We build reliable, honest relationships with our clients, team, and qualified local subcontractors—the foundation behind our consistency and finish quality.
+            </p>
+          </article>
+        </div>
+
+        <div class="community-showcase reveal">
+          <div class="community-media">
+            <img
+              src="assets/images/community-craft.jpg"
+              alt="Experienced New Zealand builder mentoring a young local apprentice on precision timber joinery"
+              loading="lazy"
+            />
+          </div>
+          <div class="community-body">
+            <span class="eyebrow">Local Impact</span>
+            <h3>Building dreams, crafting spaces—and uplifting our community.</h3>
+            <p>
+              Fourie Building Group focuses on involving the local community to up-skill young, driven tamariki in practical construction trades and site craftsmanship.
+            </p>
+            <p>
+              When you choose us to build your next residential or school project, you can feel confident that your local Bay of Plenty community benefits alongside your build.
+            </p>
+            <div class="region-tags" aria-label="Service areas">
+              <span class="region-tag">Builders Tauranga</span>
+              <span class="region-tag">Builders Papamoa</span>
+              <span class="region-tag">Builders Mount Maunganui</span>
+              <span class="region-tag">Bay of Plenty &amp; East Coast</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         TESTIMONIALS
+         ==================================================================== -->
+    <section class="section section--subtle" id="testimonials">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Client Stories</span>
+          <h2 class="section-title">
+            Trusted by homeowners <span class="muted">and school leaders.</span>
+          </h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-card reveal" style="margin:0;">
+            <p class="testimonial-quote">
+              &ldquo;Reliable, trustworthy, and skilled &mdash; that&rsquo;s Fourie Building Group.&rdquo;
+            </p>
+            <footer class="testimonial-author">
+              <span class="testimonial-name">Sue James</span>
+              <span class="testimonial-role">Principal, Brookfield College</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card reveal" style="margin:0;">
+            <p class="testimonial-quote">
+              &ldquo;Exceptional craftsmanship and attention to detail! From start to finish, they were professional, efficient, and delivered beyond our expectations. Highly recommend!&rdquo;
+            </p>
+            <footer class="testimonial-author">
+              <span class="testimonial-name">Ralph Keller</span>
+              <span class="testimonial-role">Homeowner, Papamoa</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card reveal" style="margin:0;">
+            <p class="testimonial-quote">
+              &ldquo;Great service. Very quick and well-priced. Highly recommend Wayne and his team.&rdquo;
+            </p>
+            <footer class="testimonial-author">
+              <span class="testimonial-name">Chris McGregor</span>
+              <span class="testimonial-role">Client, Tauranga</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card reveal" style="margin:0;">
+            <p class="testimonial-quote">
+              &ldquo;Choosing Fourie Building Group was the best decision we made for our home project. Their team&rsquo;s dedication to quality and customer satisfaction truly sets them apart.&rdquo;
+            </p>
+            <footer class="testimonial-author">
+              <span class="testimonial-name">James Cook</span>
+              <span class="testimonial-role">Homeowner, Tauranga</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         CONTACT SECTION (DUAL PHONE NUMBERS + SWITCHABLE FORM)
+         ==================================================================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="reveal">
+            <span class="eyebrow">Get In Touch</span>
+            <h2 class="section-title">
+              Let&rsquo;s discuss your project today.
+            </h2>
+            <p class="section-subtitle">
+              Whether you&rsquo;re planning a renovation, a new addition, or a school building programme, our team would love to chat. Call either number directly or send us a message.
+            </p>
+
+            <div class="contact-info-list">
+              <div class="contact-info-card">
+                <span class="contact-info-label">Phone (Call Either Number)</span>
+                <div class="contact-phones-row">
+                  <a href="tel:+64212726724">021 272 6724</a>
+                  <span class="contact-or">or</span>
+                  <a href="tel:+64272128011">027 212 8011</a>
+                </div>
+                <p class="contact-info-note">Monday &ndash; Friday, 7:30am &ndash; 5:00pm</p>
+              </div>
+
+              <div class="contact-info-card">
+                <span class="contact-info-label">Email</span>
+                <div class="contact-info-value">
+                  <a href="mailto:office@fouriebg.co.nz">office@fouriebg.co.nz</a>
+                </div>
+              </div>
+
+              <div class="contact-info-card">
+                <span class="contact-info-label">Base &amp; Service Area</span>
+                <div class="contact-info-value">22 Rainey Crescent, Papamoa Beach, Tauranga 3118</div>
+                <p class="contact-info-note">Serving Tauranga, Papamoa, Mount Maunganui, Bay of Plenty &amp; East Coast</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-panel reveal">
+            <form id="contact-form" novalidate>
+              <div class="form-honeypot" aria-hidden="true">
+                <label for="contact-website">Leave this field empty</label>
+                <input type="text" id="contact-website" name="website" tabindex="-1" autocomplete="off" />
+              </div>
+
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="contact-name">Your Name *</label>
+                  <input type="text" id="contact-name" name="name" placeholder="Full name" required />
+                  <span class="field-error">Please enter your name.</span>
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-company">Company or School (Optional)</label>
+                  <input type="text" id="contact-company" name="company" placeholder="e.g. School Board or Business" />
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-email">Email Address *</label>
+                  <input type="email" id="contact-email" name="email" placeholder="you@example.co.nz" required />
+                  <span class="field-error">Please enter a valid email address.</span>
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-phone">Phone Number *</label>
+                  <input type="tel" id="contact-phone" name="phone" placeholder="021 000 0000" required />
+                  <span class="field-error">Please enter your phone number.</span>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label for="contact-service">Project Type</label>
+                  <select id="contact-service" name="service">
+                    <option value="Renovations & Additions">Renovations &amp; Additions</option>
+                    <option value="School Projects">School &amp; Kura Projects</option>
+                    <option value="Planning & Project Management">Planning &amp; Project Management</option>
+                    <option value="Consultancy & General Enquiry">Consultancy &amp; General Enquiry</option>
+                  </select>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label for="contact-message">Tell Us About Your Project *</label>
+                  <textarea
+                    id="contact-message"
+                    name="message"
+                    placeholder="Share a brief overview of your project, location, and ideal timeframe..."
+                    required
+                  ></textarea>
+                  <span class="field-error">Please tell us a little about your project.</span>
+                </div>
+
+                <div class="form-footer">
+                  <button type="submit" class="btn btn--primary" id="contact-submit-btn">
+                    Send Your Enquiry
+                  </button>
+                  <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+                  <p class="form-privacy-note">
+                    We only use your contact details to follow up on your enquiry and never share them with third parties. Read our <a href="privacy.html">Privacy Policy</a>.
+                  </p>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       FOOTER
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a href="#top" class="brand-link" aria-label="Fourie Building Group — Back to top">
+            <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true">
+              <polygon points="15,17 62,9.5 62,31 15,38" fill="#0EA0AF" />
+              <polygon points="62,9.5 85,20 85,41 62,31" fill="#008D94" />
+              <polygon points="15,38 62,31 62,51.5 15,58.5" fill="#4C8491" />
+              <polygon points="62,31 85,41 85,62 62,51.5" fill="#A9B2B9" />
+              <polygon points="15,58.5 38.5,55 38.5,92 15,81" fill="#35464D" />
+              <polygon points="38.5,55 62,51.5 62,73 38.5,77" fill="#A9B2B9" />
+              <polygon points="62,51.5 85,62 85,84.5 38.5,92 38.5,77 62,73" fill="#D1D2D4" />
+            </svg>
+            <span class="brand-wordmark">
+              <span class="brand-name">FOURIE</span>
+              <span class="brand-sub">BUILDING GROUP</span>
+            </span>
+          </a>
+          <p class="footer-tagline">
+            Construction, project management, and cost-effective consultancy across Tauranga, Papamoa, Mount Maunganui, and New Zealand schools.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-list">
+            <li><a href="#services">Services &amp; Capabilities</a></li>
+            <li><a href="#schools">School Projects</a></li>
+            <li><a href="#projects">Interactive Project Gallery</a></li>
+            <li><a href="#about">About &amp; Community</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Contact</h3>
+          <ul class="footer-list">
+            <li>
+              <a href="tel:+64212726724">021 272 6724</a> or <a href="tel:+64272128011">027 212 8011</a>
+            </li>
+            <li><a href="mailto:office@fouriebg.co.nz">office@fouriebg.co.nz</a></li>
+            <li>22 Rainey Crescent, Papamoa Beach</li>
+            <li>Tauranga 3118, New Zealand</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="footer-year">2026</span> Fourie Building Group Ltd. All rights reserved.</span>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       FULL-SCREEN FROSTED LIGHTBOX MODAL (PROJECTS & SCHOOLS)
+       ====================================================================== -->
+  <div
+    class="lightbox"
+    id="project-lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-hidden="true"
+    aria-labelledby="lightbox-title"
+  >
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightbox-close-btn" aria-label="Close project viewer">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+
+      <div class="lightbox-media-wrap">
+        <img id="lightbox-img" src="" alt="" />
+        <button type="button" class="lightbox-nav lightbox-nav--prev" id="lightbox-prev-btn" aria-label="Previous project">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6" />
+          </svg>
+        </button>
+        <button type="button" class="lightbox-nav lightbox-nav--next" id="lightbox-next-btn" aria-label="Next project">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6" />
+          </svg>
+        </button>
+        <span class="lightbox-counter" id="lightbox-counter">1 / 6</span>
+      </div>
+
+      <div class="lightbox-details">
+        <div>
+          <span class="eyebrow" id="lightbox-cat" style="margin-bottom:0.35rem;">Category</span>
+          <h3 class="lightbox-title" id="lightbox-title">Project Title</h3>
+          <p class="lightbox-desc" id="lightbox-desc"></p>
+          <ul class="lightbox-meta-list" id="lightbox-deliverables"></ul>
+        </div>
+
+        <div class="lightbox-actions">
+          <a href="#contact" class="btn btn--primary" id="lightbox-enquire-btn">
+            Discuss a Similar Project
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/config.js"></script>
+  <script src="js/schools-data.js"></script>
+  <script src="js/projects-data.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

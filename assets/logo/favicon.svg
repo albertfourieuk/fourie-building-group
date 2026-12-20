@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Fourie Building Group">
+  <!-- Top Tier -->
+  <polygon points="15,17 62,9.5 62,31 15,38" fill="#0EA0AF"/>
+  <polygon points="62,9.5 85,20 85,41 62,31" fill="#008D94"/>
+  <!-- Middle Tier -->
+  <polygon points="15,38 62,31 62,51.5 15,58.5" fill="#4C8491"/>
+  <polygon points="62,31 85,41 85,62 62,51.5" fill="#A9B2B9"/>
+  <!-- Bottom Tier -->
+  <polygon points="15,58.5 38.5,55 38.5,92 15,81" fill="#35464D"/>
+  <polygon points="38.5,55 62,51.5 62,73 38.5,77" fill="#A9B2B9"/>
+  <polygon points="62,51.5 85,62 85,84.5 38.5,92 38.5,77 62,73" fill="#D1D2D4"/>
+</svg>
