@@ -1,0 +1,114 @@
+/* ==========================================================================
+   Fourie Building Group — Design Tokens (Apple-Inspired Light & Dark System)
+   Brand colours preserved directly from the Fourie Building Group logo.
+   ========================================================================== */
+
+:root {
+  /* Brand Palette (exact Fourie Building Group colours) */
+  --brand-teal: #0EA0AF;
+  --brand-teal-deep: #008D94;
+  --brand-teal-soft: rgba(14, 160, 175, 0.10);
+  --brand-blue: #0175C2;
+  --brand-blue-mid: #0590B7;
+  --brand-slate: #35464D;
+  --brand-slate-mid: #4C8491;
+  --brand-silver: #A9B2B9;
+  --brand-silver-light: #D1D2D4;
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+
+  /* Fluid Type Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: clamp(1.5rem, 2.2vw, 1.875rem);
+  --text-3xl: clamp(1.875rem, 3.2vw, 2.625rem);
+  --text-4xl: clamp(2.35rem, 4.8vw, 3.85rem);
+  --text-hero: clamp(2.55rem, 5.6vw, 4.4rem);
+
+  /* Radii */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 28px;
+  --radius-pill: 9999px;
+
+  /* Spacing & Layout */
+  --container-max: 1180px;
+  --container-pad: clamp(1.25rem, 4vw, 2.5rem);
+  --section-space: clamp(4.5rem, 8.5vw, 7.5rem);
+  --nav-height: 68px;
+
+  /* Motion */
+  --ease-apple: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --ease-spring: cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-fast: 180ms var(--ease-apple);
+  --transition-base: 320ms var(--ease-apple);
+  --transition-slow: 600ms var(--ease-spring);
+}
+
+/* Default Theme: Crisp Studio Light (White) */
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+  --bg-page: #FFFFFF;
+  --bg-subtle: #F5F5F7;
+  --bg-surface: #FFFFFF;
+  --bg-surface-alt: #F5F5F7;
+  --bg-elevated: #FFFFFF;
+  --bg-nav: rgba(255, 255, 255, 0.82);
+  --bg-nav-mobile: rgba(255, 255, 255, 0.96);
+  --bg-scrim: rgba(11, 13, 15, 0.72);
+  --bg-dark-card: #161B1E;
+
+  --text-primary: #1D1D1F;
+  --text-secondary: #585A60;
+  --text-muted: #6E6E73;
+  --text-on-brand: #FFFFFF;
+  --text-link: #0175C2;
+  --text-link-hover: #005B99;
+
+  --border-hairline: rgba(29, 29, 31, 0.09);
+  --border-strong: rgba(29, 29, 31, 0.16);
+  --input-bg: #F5F5F7;
+  --input-bg-focus: #FFFFFF;
+
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 12px 36px rgba(0, 0, 0, 0.07), 0 2px 8px rgba(0, 0, 0, 0.03);
+  --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.11), 0 4px 16px rgba(0, 0, 0, 0.04);
+  --shadow-card-hover: 0 20px 48px rgba(0, 0, 0, 0.10), 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+/* Optional Refined Dark Mode (Apple Pro Obsidian) */
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-page: #0B0D0F;
+  --bg-subtle: #111518;
+  --bg-surface: #151A1E;
+  --bg-surface-alt: #1A2025;
+  --bg-elevated: #1B2126;
+  --bg-nav: rgba(11, 13, 15, 0.80);
+  --bg-nav-mobile: rgba(11, 13, 15, 0.97);
+  --bg-scrim: rgba(0, 0, 0, 0.84);
+  --bg-dark-card: #1A2126;
+
+  --text-primary: #F5F5F7;
+  --text-secondary: #B4BAC2;
+  --text-muted: #8E959E;
+  --text-on-brand: #FFFFFF;
+  --text-link: #38B6D9;
+  --text-link-hover: #5CC8E6;
+
+  --border-hairline: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.18);
+  --input-bg: #111518;
+  --input-bg-focus: #151A1E;
+
+  --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 16px 40px rgba(0, 0, 0, 0.36);
+  --shadow-lg: 0 28px 70px rgba(0, 0, 0, 0.52);
+  --shadow-card-hover: 0 24px 56px rgba(0, 0, 0, 0.48);
+}
