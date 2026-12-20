@@ -34,6 +34,20 @@
         setOpen(false);
       }
     });
+
+    // Clicking the header or footer brand logo smoothly returns to the very top
+    document.querySelectorAll('a[href="#top"]').forEach(function (link) {
+      link.addEventListener("click", function (e) {
+        e.preventDefault();
+        if (drawer.classList.contains("is-open")) {
+          setOpen(false);
+        }
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        if (window.history && window.history.replaceState && window.location.hash) {
+          window.history.replaceState(null, "", window.location.pathname + window.location.search);
+        }
+      });
+    });
   }
 
   /* ------------------------------------------------------------------------
